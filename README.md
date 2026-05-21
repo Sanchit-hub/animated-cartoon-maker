@@ -157,7 +157,6 @@ Based on OpenCV techniques from:
 Based on First Order Motion Model:
 - Paper: "First Order Motion Model for Image Animation" (NeurIPS 2019)
 - Authors: Aliaksandr Siarohin et al.
-- Repository: https://github.com/AliaksandrSiarohin/first-order-model
 
 ## 🆘 Troubleshooting
 
