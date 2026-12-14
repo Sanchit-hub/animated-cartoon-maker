@@ -179,7 +179,9 @@ Ensure the reference video has audio and is in a supported format (MP4, AVI)
 
 ## 📄 License
 
-For educational and research purposes. See original repositories for licensing details.
+The code in this repository is released under the [MIT License](LICENSE).
+
+The First Order Motion Model code and pretrained checkpoints it uses come from their original authors and are under their own licenses (which may restrict commercial use). Check the original repositories before using them.
 
 ## 🎉 Have Fun!
 
